@@ -3,8 +3,8 @@ import { spawn } from "child_process";
 import inquirer from "inquirer";
 import path from "path";
 import {
-  Cluster,
-  FileItem,
+  type Cluster,
+  type FileItem,
   formatDate,
   formatFileSize,
   splitCluster,
@@ -29,7 +29,7 @@ export async function triageClusters(clusters: Cluster[]): Promise<void> {
     chalk.blue.bold(`\nFound ${clusters.length} clusters to triage.\n`),
   );
 
-  let currentClusters = [...clusters]; // Create a mutable copy
+  const currentClusters = [...clusters]; // Create a mutable copy
   let currentIndex = 0;
 
   while (currentIndex < currentClusters.length) {
@@ -367,9 +367,9 @@ async function triageFile(
 
       case "quit":
         console.log(chalk.yellow("Exiting triage tool..."));
-        process.exit(0);
+        return process.exit(0);
 
-      case "rename":
+      case "rename": {
         const { newName } = await inquirer.prompt([
           {
             type: "input",
@@ -403,6 +403,7 @@ async function triageFile(
         displayClusterSummary(originalCluster, fileStatuses);
 
         return true;
+      }
 
       case "info":
         await displayFileInfo(file.filePath);

@@ -8,7 +8,7 @@ import path from "path";
 import {
   analyzeClusteringResults,
   autoClusterFiles,
-  FileItem,
+  type FileItem,
 } from "./clustering.js";
 import { EmbeddingService } from "./embeddings.js";
 import {
@@ -142,9 +142,8 @@ async function getFileInfo(
 
     // Check cache status
     console.log(chalk.blue("\n--- Cache Status ---"));
-    const cachedResult = await embeddingService.getCachedEmbeddingInfo(
-      filePath,
-    );
+    const cachedResult =
+      await embeddingService.getCachedEmbeddingInfo(filePath);
     if (cachedResult) {
       console.log(chalk.green("✓ File is cached"));
       console.log(chalk.gray(`Strategy used: ${cachedResult.strategy}`));
@@ -440,7 +439,6 @@ async function main() {
         // Cluster files with progress
         console.log(chalk.blue("\nClustering files..."));
 
-        let clusters;
         // Always use auto-clustering
         console.log(
           chalk.blue(
@@ -459,7 +457,7 @@ async function main() {
           },
         );
 
-        clusters = autoResult.clusters;
+        const clusters = autoResult.clusters;
 
         // Show auto-clustering results
         console.log(

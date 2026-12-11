@@ -1,6 +1,6 @@
 import chalk from "chalk";
 import { exec } from "child_process";
-import { promises as fs, Stats } from "fs";
+import { promises as fs, type Stats } from "fs";
 import path from "path";
 import { encoding_for_model } from "tiktoken";
 import { promisify } from "util";
@@ -347,9 +347,8 @@ async function extractNonTextContent(
           strategy: strategy.name || "strategy-executed",
         };
       }
-    } catch (error) {
+    } catch {
       // Continue to next strategy if this one fails
-      continue;
     }
   }
 

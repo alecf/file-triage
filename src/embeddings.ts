@@ -368,7 +368,7 @@ export class EmbeddingService {
         }
         return "Unknown validation failure";
 
-      case "strings":
+      case "strings": {
         if (cleanOutput.length <= 50) {
           return `Output too short: ${cleanOutput.length} characters (need >50)`;
         }
@@ -382,6 +382,7 @@ export class EmbeddingService {
           return "Output contains no letters";
         }
         return "Unknown validation failure";
+      }
 
       default:
         return "Unknown tool validation failure";

@@ -241,9 +241,9 @@ export class HDBSCAN {
         (components.length < 2 && components.every((c) => c.length === 1))
       ) {
         this.log("reach leafe cluster");
-      } else if (components.length == 0) {
+      } else if (components.length === 0) {
         this.log("reach leafe cluster");
-      } else if (components.length == 2) {
+      } else if (components.length === 2) {
         this.log("successfully split cluster into 2");
       } else {
         throw new Error(
