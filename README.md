@@ -103,6 +103,7 @@ You can safely delete these cache files if needed - they will be regenerated on 
 bun run lint         # Biome lint + format check
 bun run lint:fix     # apply Biome fixes
 bun run check-types  # TypeScript type check
+bun run test         # tests (bun test)
 ```
 
 ## Requirements
