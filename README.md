@@ -97,6 +97,14 @@ The tool creates `.triage.json` files in each directory to cache embeddings. The
 
 You can safely delete these cache files if needed - they will be regenerated on the next run.
 
+## Development
+
+```bash
+bun run lint         # Biome lint + format check
+bun run lint:fix     # apply Biome fixes
+bun run check-types  # TypeScript type check
+```
+
 ## Requirements
 
 - Node.js 18+ (runtime) and Bun (package manager)
