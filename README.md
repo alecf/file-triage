@@ -13,8 +13,8 @@ A CLI tool for triaging files using OpenAI embeddings and HDBSCAN clustering.
 ## Installation
 
 ```bash
-npm install
-npm run build
+bun install
+bun run build
 ```
 
 ## Usage
@@ -28,7 +28,7 @@ export OPENAI_API_KEY="your-api-key-here"
 Run the tool on one or more directories:
 
 ```bash
-npm start ~/Downloads ~/Documents
+bun start ~/Downloads ~/Documents
 # or
 ./dist/index.js ~/Downloads ~/Documents
 ```
@@ -99,6 +99,6 @@ You can safely delete these cache files if needed - they will be regenerated on 
 
 ## Requirements
 
-- Node.js 18+
+- Node.js 18+ (runtime) and Bun (package manager)
 - OpenAI API key
 - Unix-like system (for file analysis tools)
