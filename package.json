@@ -23,7 +23,7 @@
     "hdbscan-ts": "^1.0.17",
     "inquirer": "^12.9.6",
     "openai": "^7.69.0",
-    "ora": "^8.0.1",
+    "ora": "^10.0.0",
     "p-limit": "^7.3.3",
     "tiktoken": "^1.0.22",
     "xxhash-wasm": "^1.0.2"
