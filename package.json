@@ -22,7 +22,7 @@
     "commander": "^15.1.0",
     "hdbscan-ts": "^1.0.17",
     "inquirer": "^14.3.1",
-    "openai": "^7.69.0",
+    "openai": "^7.72.0",
     "ora": "^10.0.0",
     "p-limit": "^7.3.3",
     "tiktoken": "^1.0.22",
@@ -31,7 +31,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@types/inquirer": "^9.0.7",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2"
   },
